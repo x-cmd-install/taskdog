@@ -47,12 +47,12 @@ Total: **77,365** lines of code across **802** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 20 | 1 | 1 | 1 | 22 |
-| last60d | 2026-09-29 | 4 | 46 | 1 | 2 | 1 | 51 |
-| 90d | 2026-08-30 | 5 | 63 | 1 | 2 | 1 | 69 |
-| last180d | 2026-06-01 | 15 | 232 | 1 | 76 | 17 | 252 |
-| 360d | 2025-12-03 | 46 | 614 | 1 | 164 | 24 | 682 |
-| last720d | 2024-12-08 | 46 | 731 | 1 | 490 | 24 | 1199 |
+| 30d | 2026-10-30 | 2 | 20 | 1 | 1 | 1 | 22 |
+| last60d | 2026-09-30 | 4 | 46 | 1 | 2 | 1 | 51 |
+| 90d | 2026-08-31 | 5 | 60 | 1 | 2 | 1 | 69 |
+| last180d | 2026-06-02 | 15 | 230 | 1 | 74 | 17 | 252 |
+| 360d | 2025-12-04 | 46 | 612 | 1 | 163 | 24 | 682 |
+| last720d | 2024-12-09 | 46 | 731 | 1 | 490 | 24 | 1199 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for taskdog lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:49:54Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:32:22Z._
