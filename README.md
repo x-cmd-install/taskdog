@@ -14,11 +14,11 @@ x install taskdog
 
 ## Code insight
 
-Total: **77,799** lines of code across **803** files in the top 5 languages.
+Total: **78,206** lines of code across **804** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 76,183 | 4,074 | 14,934 | 785 |
+| Python | 76,590 | 4,088 | 15,028 | 786 |
 | Json | 537 | 0 | 0 | 1 |
 | Toml | 478 | 328 | 104 | 10 |
 | Makefile | 340 | 23 | 70 | 6 |
@@ -41,18 +41,18 @@ Total: **77,799** lines of code across **803** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 735 · **Open PRs**: 5 · **Closed issues**: 492 · **Open issues**: 22 · **Commits**: 1203
+- **Releases**: 46 · **Merged PRs**: 736 · **Open PRs**: 4 · **Closed issues**: 493 · **Open issues**: 21 · **Commits**: 1204
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 20 | 5 | 1 | 1 | 25 |
-| last60d | 2026-10-06 | 4 | 45 | 5 | 2 | 1 | 51 |
-| 90d | 2026-09-06 | 5 | 64 | 5 | 2 | 1 | 70 |
-| last180d | 2026-06-08 | 11 | 176 | 5 | 46 | 9 | 191 |
-| 360d | 2025-12-10 | 46 | 600 | 5 | 160 | 22 | 662 |
-| last720d | 2024-12-15 | 46 | 735 | 5 | 492 | 22 | 1203 |
+| 30d | 2026-11-06 | 2 | 21 | 4 | 1 | 1 | 17 |
+| last60d | 2026-10-07 | 4 | 46 | 4 | 2 | 1 | 51 |
+| 90d | 2026-09-07 | 5 | 63 | 4 | 2 | 1 | 65 |
+| last180d | 2026-06-09 | 10 | 177 | 4 | 46 | 9 | 188 |
+| 360d | 2025-12-11 | 46 | 595 | 4 | 160 | 21 | 620 |
+| last720d | 2024-12-16 | 46 | 736 | 4 | 493 | 21 | 1204 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for taskdog lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:49:22Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:32:47Z._
