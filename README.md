@@ -37,7 +37,7 @@ Total: **79,944** lines of code across **806** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 373 · **Forks**: 42 · **Open issues**: 515 · **Contributors**: 23
+- **Stars**: 373 · **Forks**: 43 · **Open issues**: 515 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **79,944** lines of code across **806** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 36 | 1 | 2 | 0 | 43 |
-| last60d | 2026-10-17 | 5 | 57 | 1 | 2 | 1 | 61 |
-| 90d | 2026-09-17 | 6 | 82 | 1 | 3 | 1 | 88 |
-| last180d | 2026-06-19 | 12 | 195 | 1 | 42 | 8 | 208 |
-| 360d | 2025-12-21 | 44 | 574 | 1 | 159 | 20 | 631 |
-| last720d | 2024-12-26 | 48 | 761 | 1 | 495 | 20 | 1231 |
+| 30d | 2026-11-17 | 3 | 36 | 1 | 2 | 0 | 43 |
+| last60d | 2026-10-18 | 4 | 57 | 1 | 2 | 1 | 61 |
+| 90d | 2026-09-18 | 6 | 81 | 1 | 3 | 1 | 88 |
+| last180d | 2026-06-20 | 12 | 195 | 1 | 42 | 8 | 208 |
+| 360d | 2025-12-22 | 44 | 574 | 1 | 159 | 20 | 631 |
+| last720d | 2024-12-27 | 48 | 761 | 1 | 495 | 20 | 1231 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for taskdog lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:55:04Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T05:51:22Z._
