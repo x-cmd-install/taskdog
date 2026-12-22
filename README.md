@@ -14,11 +14,11 @@ x install taskdog
 
 ## Code insight
 
-Total: **79,944** lines of code across **806** files in the top 5 languages.
+Total: **80,516** lines of code across **807** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 78,328 | 4,076 | 15,331 | 788 |
+| Python | 78,900 | 4,095 | 15,441 | 789 |
 | Json | 537 | 0 | 0 | 1 |
 | Toml | 478 | 328 | 104 | 10 |
 | Makefile | 340 | 23 | 70 | 6 |
@@ -33,26 +33,26 @@ Total: **79,944** lines of code across **806** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.32.0` (2026-12-16)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-22
 
 ## Popularity
 
-- **Stars**: 373 · **Forks**: 43 · **Open issues**: 515 · **Contributors**: 23
+- **Stars**: 373 · **Forks**: 43 · **Open issues**: 516 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 761 · **Open PRs**: 1 · **Closed issues**: 495 · **Open issues**: 20 · **Commits**: 1231
+- **Releases**: 48 · **Merged PRs**: 766 · **Open PRs**: 0 · **Closed issues**: 495 · **Open issues**: 21 · **Commits**: 1236
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 35 | 1 | 2 | 0 | 36 |
-| last60d | 2026-10-22 | 4 | 54 | 1 | 2 | 1 | 54 |
-| 90d | 2026-09-22 | 6 | 78 | 1 | 3 | 1 | 85 |
-| last180d | 2026-06-24 | 12 | 189 | 1 | 42 | 8 | 198 |
-| 360d | 2025-12-26 | 43 | 568 | 1 | 155 | 20 | 608 |
-| last720d | 2024-12-31 | 48 | 761 | 1 | 495 | 20 | 1231 |
+| 30d | 2026-11-22 | 3 | 40 | 0 | 1 | 1 | 41 |
+| last60d | 2026-10-23 | 4 | 59 | 0 | 2 | 2 | 59 |
+| 90d | 2026-09-23 | 6 | 83 | 0 | 3 | 2 | 90 |
+| last180d | 2026-06-25 | 12 | 193 | 0 | 42 | 9 | 203 |
+| 360d | 2025-12-27 | 43 | 561 | 0 | 155 | 21 | 613 |
+| last720d | 2025-01-01 | 48 | 766 | 0 | 495 | 21 | 1236 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for taskdog lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:32:09Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:50:23Z._
