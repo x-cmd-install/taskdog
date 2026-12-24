@@ -10,3 +10,15 @@
     - kohei-wada@aur
   licenses:
     - MIT
+- repo: vaur
+  srcname: taskdog
+  binname: taskdog
+  visiblename: taskdog
+  version: 0.32.0
+  origversion: 0.32.0-1
+  status: unique
+  summary: Task management system with CLI/TUI and a REST API server (GTD, time tracking, schedule optimization)
+  maintainers:
+    - kohei-wada@aur
+  licenses:
+    - MIT
