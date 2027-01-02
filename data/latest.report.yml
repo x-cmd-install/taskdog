@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.32.0"
   latestRelease: "v0.32.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:47:18Z
+  collectedAt: 2027-01-02T06:05:22Z
 timeline:
   created: 2025-10-10
   lastCommit: 2026-12-22
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-16
   lastPrerelease: 
 popularity:
-  star: 374
+  star: 375
   watcher: 3
   fork: 48
   release: 48
@@ -33,7 +33,7 @@ language:
 totalBytes: 3450629
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
     mergedPR: 31
     openPR: 7
@@ -41,7 +41,7 @@ recent:
     openIssue: 1
     commit: 36
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 4
     mergedPR: 51
     openPR: 7
@@ -49,7 +49,7 @@ recent:
     openIssue: 2
     commit: 58
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 6
     mergedPR: 78
     openPR: 7
@@ -57,15 +57,15 @@ recent:
     openIssue: 2
     commit: 85
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 11
-    mergedPR: 189
+    mergedPR: 185
     openPR: 7
     closedIssue: 42
     openIssue: 9
     commit: 203
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 42
     mergedPR: 553
     openPR: 7
@@ -73,7 +73,7 @@ recent:
     openIssue: 21
     commit: 608
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 48
     mergedPR: 766
     openPR: 7
@@ -89,7 +89,7 @@ total:
   commit: 1236
 ---
 path: /home/runner/.x-repo/github.com/Kohei-Wada/taskdog
-collectedAt: 2027-01-01T06:47:21Z
+collectedAt: 2027-01-02T06:05:25Z
 loc:
   Python:
     code: 78900
